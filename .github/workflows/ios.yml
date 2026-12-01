@@ -13,15 +13,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Xcode version
-        run: xcodebuild -version
+      - name: Extract source
+        run: |
+          mkdir -p ios-source
+          unzip -o SSN_music_iOS_0.2.0_source.zip -d ios-source
 
       - name: Build unsigned iPhone app
-        run: bash BUILD_IPA.sh
+        run: |
+          cd ios-source
+          bash BUILD_IPA.sh
 
       - name: Upload IPA
         uses: actions/upload-artifact@v4
         with:
           name: SSN.music-iOS-0.2.0
-          path: build/SSN.music_iOS_0.2.0_unsigned.ipa
+          path: ios-source/build/SSN.music_iOS_0.2.0_unsigned.ipa
           if-no-files-found: error
