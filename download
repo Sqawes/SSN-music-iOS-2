@@ -1,0 +1,11 @@
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+__pycache__/
+*.pyc
+*.sqlite
+*.sqlite-*
+*.dpapi
+*.key
+.DS_Store

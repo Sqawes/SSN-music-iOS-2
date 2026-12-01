@@ -1,0 +1,13 @@
+test_admin_blocked (test_bridge.BridgeTests.test_admin_blocked) ... ok
+test_audio (test_bridge.BridgeTests.test_audio) ... ok
+test_auth (test_bridge.BridgeTests.test_auth) ... ok
+test_cross_origin (test_bridge.BridgeTests.test_cross_origin) ... ok
+test_favorite (test_bridge.BridgeTests.test_favorite) ... ok
+test_health (test_bridge.BridgeTests.test_health) ... ok
+test_range (test_bridge.BridgeTests.test_range) ... ok
+test_state (test_bridge.BridgeTests.test_state) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.559s
+
+OK
